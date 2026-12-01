@@ -33,4 +33,4 @@
 - The data covers a single cohort from one Iranian telecom company, so the results may not generalise.
 
 ## Files
-- `cluster_and_classify.ipynb`: full analysis notebook
+- Telecom_Clusteting_&_Classification.ipynb`: full analysis notebook
